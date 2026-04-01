@@ -23,7 +23,7 @@ https://paraschaturvedi.github.io/car-scroll-animation
 
 ## Live Demo
 
-(Add your deployed link here)
+https://scroll-hero-animation-eight.vercel.app
 
 ## Installation
 
